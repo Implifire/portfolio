@@ -6,9 +6,9 @@
 Implifire sells custom business software and a few productized services to local business owners. It needed a credible home base, a low-friction first step (a free strategy session), and separate landing pages for each offer, all fast, static and cheap to run.
 
 ## What I built
-- **implifire.com:** the main site. Positioning, Ignite OS overview, industries, demos, work, offers and pricing, with a "free systems audit" entry point.
+- **implifire.com:** the main site. Positioning, Implifire Agents overview, industries, demos, work, offers and pricing, with a "free systems audit" entry point.
 - **strategy.implifire.com:** the free Business Systems Strategy Session page. Inquiry form with a honeypot field, UTM capture, hand-off to a booking calendar, privacy and terms pages. I rebuilt it as lightweight static files from an archived Next.js build.
-- **grow.implifire.com:** the offer funnel for home-service owners, plus the Ignite OS pages.
+- **grow.implifire.com:** the offer funnel for home-service owners, plus the Implifire Agents pages.
 - **start.implifire.com:** social media management offer page.
 - **leads.implifire.com:** LeadWatch offer page (local buying-intent alerts).
 - **A partner job listing** for commission-only sales partners, with a short apply form.

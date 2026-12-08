@@ -9,7 +9,8 @@ Where something is public, there is a verified live link and screenshots. Where 
 |---|---|---|---|
 | 1 | [Implifire site and funnels](projects/01-implifire-site-and-funnels.md) | Static web, Vercel, Stripe, Calendly | [implifire.com](https://implifire.com) |
 | 2 | [SocialPro, multi-tenant social content app](projects/02-socialpro-app.md) | Next.js 15, React 19, Blob, Stripe | [implifire-socialpro.vercel.app](https://implifire-socialpro.vercel.app) |
-| 3 | [Ignite OS](projects/03-ignite-os.md) | Node, JS, interview engine | [grow.implifire.com/ignite](https://grow.implifire.com/ignite) |
+| 3 | [Implifire Agents](projects/03-implifire-agents.md) | Static web, Vercel, Stripe | [grow.implifire.com/ignite](https://grow.implifire.com/ignite) |
+|  | Ignite OS (in development) | Node, JS, interview engine | not public yet |
 | 4 | [Business Score (preview)](projects/04-business-score.md) | JS, Vercel functions, Blob | [implifire-score-preview.vercel.app](https://implifire-score-preview.vercel.app) |
 | 11 | [Pad Scout](projects/11-pad-scout.md) | JS web app, scoring model | [pad-scout.vercel.app](https://pad-scout.vercel.app) |
 
